@@ -9,3 +9,8 @@ public/episodes/*/audio/
 __pycache__/
 .serena/
 public/assets/library/
+studio-data/
+dashboard/dist/
+public/assets/imported/
+public/episodes/p-*/
+episodes/p-*/

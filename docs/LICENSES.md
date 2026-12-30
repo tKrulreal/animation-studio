@@ -31,6 +31,8 @@ Video mẫu YouTube trong brief không truy cập được qua web tool. Chưa x
 
 ## Repo tham khảo chưa cài
 
+Dashboard 0.2 bổ sung `@remotion/player` 4.0.552 theo cùng giấy phép Remotion đã lưu và Vite 8.4.6 (MIT). Node SQLite là module đi kèm Node 24; không thêm SQLite package ngoài. License đi kèm các dependency được giữ trong node_modules khi cài; package-lock.json pin phiên bản. Không dùng/import mã từ Sign-in-with-ChatGPT DevKit có giấy phép phi thương mại; dashboard chỉ gọi Codex CLI chính thức đã có trên máy.
+
 - Animation Skills: có bộ style/template; MVP handmade cut-out đã được CStack đáp ứng, không thêm dependency style trùng lặp.
 - Storytake: workflow short-video self-hosted; chưa cần vì MVP không xây dashboard.
 - Storybook-ai: mô hình theme → storybook video; có thể tham khảo tổ chức nội dung về sau, không đưa pipeline khác vào MVP.

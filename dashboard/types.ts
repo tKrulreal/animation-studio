@@ -1,0 +1,12 @@
+import type {FilmData,StoryScene} from '../src/studio/types';
+export type Track={enabled:boolean;volume:number;fadeIn:number;fadeOut:number;assetId?:string|null;loop?:boolean;duck?:boolean};
+export type Config={title:string;idea:string;script:string;style:string;duration:number;ratio:string;language:string;voice:string;mode:string;subtitles:boolean;audio:{voice:Track;sfx:Track;music:Track}};
+export type Story={title:string;scenes:StoryScene[]};
+export type Project={id:string;config:Config;story:Story|null;revision:number;updatedAt:string;createdAt:string;film?:FilmData|null;previewReady?:boolean;finalReady?:boolean;archived?:boolean};
+export type Job={id:string;projectId:string;status:string;stage:string;progress:number;error?:string;createdAt:string};
+export type Asset={id:string;name:string;kind:string;src:string;rights:string;duration?:number};
+export type Boot={styles:{id:string;name:string;status:string;description:string;palette?:string[]}[];characters:{id:string;name:string;color:string;description:string;voice:string}[];voices:string[];actions:string[];props:string[];auth:{ready:boolean;message:string};token:string};
+export const stageNames:Record<string,string>={queued:'Trong hàng đợi',script:'Kịch bản',storyboard:'Storyboard',assets:'Style & assets',voiceover:'Giọng đọc',subtitles:'Phụ đề','sound-design':'Âm thanh',preview:'Bản xem trước',render:'Render MP4','quality-check':'Kiểm tra chất lượng',export:'Đã xuất file'};
+export const statusNames:Record<string,string>={queued:'Đang chờ',running:'Đang xử lý',cancelling:'Đang hủy',cancelled:'Đã hủy',failed:'Có lỗi',interrupted:'Bị gián đoạn',awaiting_approval:'Chờ bạn duyệt',completed:'Hoàn thành'};
+export const actionNames:Record<string,string>={discover:'Đạo cụ xuất hiện',conflict:'Lung lay, gặp trở ngại',attempt:'Đưa đạo cụ sang bên kia',realize:'Dừng lại, nhận ra',resolve:'Cùng nâng, cùng giải quyết'};
+export const propNames:Record<string,string>={plant:'Chậu cây',book:'Quyển vẽ',clock:'Đồng hồ',umbrella:'Chiếc ô',coin:'Đồng xu',heart:'Trái tim',ticket:'Tấm vé',cup:'Chiếc cốc',star:'Ngôi sao',bag:'Chiếc túi'};

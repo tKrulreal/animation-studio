@@ -88,5 +88,9 @@ def prepare(episode_id: str) -> None:
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('episode', choices=['ep001'])
-    prepare(parser.parse_args().episode)
+    parser.add_argument('episode')
+    episode_id = parser.parse_args().episode
+    import re
+    if not re.fullmatch(r'[a-zA-Z0-9_-]{1,90}', episode_id):
+        parser.error('Invalid episode ID')
+    prepare(episode_id)

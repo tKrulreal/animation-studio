@@ -1,6 +1,81 @@
 # AI Animation Studio
 
-Studio hoạt hình kể chuyện tiếng Việt chạy local: Codex điều hành → CStack chuẩn bị nội dung/storyboard → VieNeu ONNX tạo thoại → Remotion dựng hình → FFmpeg kiểm tra/xuất file.
+Ứng dụng sản xuất animation tiếng Việt chạy local trên Windows. Dashboard React → Codex CLI tạo JSON kịch bản/storyboard → VieNeu ONNX tạo thoại → Remotion dựng hình → FFmpeg mix, kiểm tra và xuất MP4. Pipeline EP001 cũ vẫn dùng được.
+
+## Sử dụng dashboard hằng ngày
+
+1. Nhấn đúp **start-studio.bat**. Mở [Animation Studio](http://127.0.0.1:3210).
+2. Chọn **Video mới**, nhập ý tưởng hoặc kịch bản.
+3. Chọn style, thời lượng mục tiêu, tỷ lệ, giọng, phụ đề và các lớp âm thanh.
+4. Chọn **Automatic** để chạy đến MP4 hoặc **Assisted** để duyệt storyboard và preview trong dashboard. Nhấn **Generate**.
+5. Khi hoàn thành, **Tải MP4 hoàn chỉnh**, tải SRT hoặc **Mở thư mục output**.
+
+Tab **Storyboard** cho sửa lời thoại, đạo cụ, hành động, biểu cảm, camera, chuyển cảnh, ảnh nền và SFX từng cảnh. **Tạo lại cảnh bằng Codex** chỉ thay cảnh được chọn. **Thư viện** nhập ảnh/âm thanh và ghi nguồn, quyền sử dụng. **Hàng đợi** hiển thị tiến độ, lỗi, hủy và tiếp tục từ checkpoint.
+
+Đổi project sẽ lưu nội dung đang sửa; nếu dữ liệu không hợp lệ, Studio báo lỗi để bạn sửa trước. Nếu sửa project đang chờ duyệt preview, nhấn Generate để dựng preview mới rồi mới duyệt.
+
+**stop-studio.bat** dừng server và tiến trình con. Đóng tab không tự dừng server. Nếu bị ngắt điện/đóng tiến trình, mở lại rồi bấm **Tiếp tục** ở tác vụ bị gián đoạn. Sau khi khởi động lại backend, tải lại trang nếu tab cũ báo lỗi phiên.
+
+Cần Node **24+**, npm, Codex CLI chính thức, FFmpeg/ffprobe và môi trường Python/model local đã cài. Khi server đang chạy, launcher dùng lại server hiện có. Sau sửa source, dừng/mở lại để build dashboard mới.
+
+## Codex và tài khoản ChatGPT
+
+Backend dùng [Codex CLI chính thức ở chế độ non-interactive](https://developers.openai.com/codex/noninteractive), không gọi một API tự mô phỏng từ cookie. Kiểm tra bằng `codex login status`; nếu cần, chạy `codex login` và tự đăng nhập trong trình duyệt. [Hướng dẫn xác thực chính thức](https://developers.openai.com/codex/auth).
+
+CLI được ép đăng nhập ChatGPT; loại bỏ biến API key/endpoint khỏi môi trường child. Không có fallback thanh toán API. Phiên Plus đang có đã tạo thành công JSON kịch bản và tạo lại một cảnh thực tế. Hạn mức Codex vẫn áp dụng; hết hạn mức sẽ dừng, giữ checkpoint để tiếp tục. Không có cam kết chạy vô hạn hay quyền tạo ảnh/nhạc/video hosted từ Plus.
+
+Mỗi lần AI chỉ nhận brief, schema, nhân vật và đạo cụ đã đăng ký. Không đọc lại toàn repo hoặc sinh lại source. CLI read-only, ephemeral, shell tool tắt, không web search/subagent, không lưu raw reasoning/token. Backend chỉ chạy lệnh cố định với tham số tách riêng. Không thay đổi cấu hình Codex global.
+
+## Tính năng và giới hạn bản 0.2
+
+| Phần | Trạng thái |
+|---|---|
+| Dashboard, project, storyboard, scene editor, hàng đợi, log, resume/cancel | Đã triển khai; dữ liệu SQLite local |
+| Player, preview, H.264/AAC MP4, SRT, metadata, technical QA | Đã chạy thực tế |
+| 2D Cartoon, Paper Cutout, 2.5D Storytelling | Template SVG đã triển khai; 2.5D là nhiều lớp/parallax, không phải model 3D |
+| Comic Book, Motion Graphics, Oil Painting, Watercolor, Anime, 3D Cartoon | Chưa triển khai, hiển thị đúng trong UI |
+| Nhân vật | Tí/Bông nguyên bản, dùng chung rig; chưa có trình tạo rig nhân vật tùy ý |
+| Hành động/đạo cụ | 5 hành động và 10 đạo cụ; chưa thể diễn mọi nội dung tưởng tượng như AI video tự do |
+| Ngôn ngữ/voice | Tiếng Việt, 3 preset dẫn chuyện; thoại Tí/Bông có preset riêng; chưa có TTS đa ngôn ngữ |
+| Audio | Voice/SFX/music độc lập, gain/fade/loop, ducking nhạc theo thoại, static loudness master/peak guard |
+| Nhạc nền | Chỉ file do người dùng nhập có quyền; chưa có nhạc mặc định hoặc provider tạo nhạc |
+| Ảnh | Nhập local có quyền; interface provider đã có, ComfyUI/API chưa triển khai |
+| Thời lượng | Mục tiêu 15–90 giây; timing cuối từ WAV. Kịch bản ngắn có thể ra video ngắn hơn mục tiêu |
+| QA | Codec/fps/kích thước/thời lượng/loudness/true peak tự động; tính hấp dẫn và độ tự nhiên cần người xem/nghe lại |
+| Sử dụng | Một người, localhost; chưa có tài khoản nhiều người, phân quyền mạng, timeline kéo thả, auto-upload YouTube |
+
+Các cảnh dựng theo hành động/đạo cụ/camera đã chọn. Mô tả hình ảnh là nội dung storyboard để duyệt/hướng dẫn Codex; nó không tự sinh artwork hoặc chuyển động hoàn toàn mới. Lời kịch bản do AI chia cảnh cần được kiểm tra lại trước xuất bản.
+
+## Kiến trúc và dữ liệu dashboard
+
+- `dashboard/`: UI React, Vite; [Remotion Player](https://www.remotion.dev/docs/player) dùng cùng `src/studio/StudioFilm.tsx` với renderer.
+- `studio/server.mjs`: HTTP loopback 3210, Host/Origin/CSRF, upload/stream MP4, mở Explorer.
+- `studio/store.mjs`: `node:sqlite`, project/job/event/asset; `studio-data/studio.sqlite` tách khỏi SQLite CStack.
+- `studio/runner.mjs`: job tuần tự và checkpoint Script → Assets → Voice → Subtitles → Sound → Preview → Render → QC → Export.
+- `studio/codex.mjs`: official CLI, structured JSON và cache; `shared/styles.json`, `shared/characters.json` là registry.
+- `tools/prepare_episode.py`: giữ pipeline EP001, mở rộng cho ID project hợp lệ; TTS cache từng câu/model revision.
+- `tools/studio_audio.py`: 48kHz stereo, ba lớp; nhạc/SFX nhập không được tải từ URL ngoài.
+- `episodes/p-<uuid>/`: kịch bản/storyboard JSON/Markdown, timing WAV/SRT, audio plan/report, approvals/checkpoints, film.json.
+- `public/episodes/p-<uuid>/`: audio local có version; `public/assets/imported/`: asset bất biến và nguồn/quyền trong DB.
+- `output/p-<uuid>/`: preview/final, still từng cảnh, render metrics, SRT, QA và metadata quyền tài nguyên.
+
+Cache script theo nội dung; TTS theo câu; audio theo settings/cue; picture tách khỏi mix; bundle theo fingerprint source. Mỗi render đồng bộ media cần dùng vào bundle/public, tránh thiếu ảnh mới trên Windows. Chỉ một tác vụ nặng chạy một lúc, renderer concurrency 2, VieNeu CPU 6 threads. Không tải thêm model hoặc cài CUDA.
+
+Backup khi server đã dừng: `studio-data/`, `episodes/`, `public/episodes/`, `public/assets/imported/` và `output/`. Các thư mục runtime không commit để tránh đưa audio, dữ liệu project và file lớn vào Git. Model luôn nằm ở `D:\ai-models`.
+
+Kiểm tra bổ sung:
+
+```powershell
+. .\tools\Environment.ps1
+npm run typecheck
+npm run build:dashboard
+npm run test:studio
+.venv\Scripts\python.exe -m unittest discover -s tools/tests -v
+```
+
+Các kết quả thực tế và những phần chưa kiểm tra: [docs/DASHBOARD-QA.md](docs/DASHBOARD-QA.md).
+
+## Pipeline EP001 trước dashboard
 
 MVP có EP001 **Chia bánh mì cho công bằng**, 2 nhân vật nguyên bản Tí/Bông, 7 cảnh, 34,77 giây. Người dùng đã duyệt storyboard; trạng thái và kết quả chạy thực tế ở [docs/STATUS.md](docs/STATUS.md).
 
@@ -79,4 +154,4 @@ npm run typecheck
 
 Đầu ra hoàn chỉnh dự kiến 1080x1920, 30fps, MP4 H.264/yuv420p + AAC. Preview ở nửa độ phân giải. Đo loudness và dùng ffprobe; kiểm tra hình ảnh bằng keyframe, strip chuyển động và frame cuối. Cần người dùng nghe lại độ tự nhiên/phát âm và xem chuyển động trước khi xuất bản.
 
-MVP dừng sau video đầu để đánh giá. Chưa có dashboard, batch production hoặc tự đăng YouTube. ChatGPT Plus không được xem là API/billing cho code chạy tự động.
+EP001 giữ nguyên để so sánh/regression. Dashboard 0.2 bổ sung job tuần tự nhưng không tự đăng YouTube. Dùng Codex qua đăng nhập chính thức khác với thanh toán OpenAI API; dashboard không dùng API key. Giấy phép các thư viện/model giữ ở docs/LICENSES.md.

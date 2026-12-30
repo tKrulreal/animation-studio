@@ -1,6 +1,6 @@
 # Trạng thái bàn giao — 2026-12-30
 
-Phase 0 và video thử nghiệm Phase 1 đã hoàn thành: storyboard được duyệt, audio local, phụ đề, rig, bản preview và MP4 diễn hoạt đầy đủ. Thông số kết quả cuối ở output/ep001/qa-final.json và final-resources.json. Dừng để người dùng đánh giá, chưa triển khai Phase 2.
+Phase 0/1 và EP001 giữ nguyên. Phase 2 đã được người dùng cho phép và triển khai: dashboard local, official Codex CLI, job runner SQLite, ba style template, ba lớp âm thanh, scene editor, Player, preview và export. Khởi động bằng start-studio.bat, xem README.md và docs/DASHBOARD-QA.md. Phần dưới giữ lịch sử Phase 0/1; các dòng “chưa có dashboard” trong lịch sử không mô tả trạng thái hiện hành.
 
 ## Môi trường và phạm vi
 

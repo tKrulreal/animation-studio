@@ -1,0 +1,3 @@
+export type StoryScene={scene_id:string;label:string;visual:string;action:string;prop:string;expression:string;camera:string;transition:string;backgroundAssetId:string|null;lines:{speaker:string;text:string}[]};
+export type TimingScene=StoryScene&{from:number;durationInFrames:number};
+export type FilmData={id:string;title:string;style:string;width:number;height:number;fps:number;durationInFrames:number;subtitles:boolean;audioSrc?:string;scenes:TimingScene[];segments:{from:number;durationInFrames:number;speaker:string;envelope:number[];caption:{text:string;startMs:number;endMs:number;timestampMs:null;confidence:null}}[];backgrounds:Record<string,string>};

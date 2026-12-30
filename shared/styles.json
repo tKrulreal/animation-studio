@@ -1,0 +1,11 @@
+[
+  {"id":"2d-cartoon","name":"2D Cartoon","status":"ready","description":"Nét viền rõ, biểu cảm và chuyển động tay; hai nhân vật Tí và Bông.","palette":["#d7e7f1","#315774","#f5c25e","#43867b"],"texture":"flat","background":"courtyard","layout":"two-character-stage","camera":"gentle-push","transition":"cut-or-fade","font":"Arial","captions":"dark-rounded","lighting":"flat daylight","assets":["student-ti","student-bong","vector-props"],"template":"StudioFilm/cartoon"},
+  {"id":"paper-cutout","name":"Paper Cutout","status":"ready","description":"Giấy xếp lớp, bóng cắt, nhân vật chuyển động từng nhịp.","palette":["#e6d9bd","#665641","#d78e57","#528179"],"texture":"paper-fibres","background":"layered-paper","layout":"paper-stage","camera":"stepped-pan","transition":"slide-or-cut","font":"Arial","captions":"paper-label","lighting":"offset soft shadows","assets":["student-ti","student-bong","vector-props"],"template":"StudioFilm/paper"},
+  {"id":"storytelling-25d","name":"2.5D Storytelling","status":"ready","description":"Sân khấu nhiều lớp, chiều sâu phối cảnh và camera parallax. Nhân vật vẫn là rig 2D.","palette":["#d6e8ef","#254859","#f4c45f","#57978a"],"texture":"soft-depth","background":"parallax-garden","layout":"foreground-midground-background","camera":"parallax-dolly","transition":"fade","font":"Arial","captions":"floating-panel","lighting":"layer shadows","assets":["student-ti","student-bong","vector-props"],"template":"StudioFilm/depth"},
+  {"id":"comic-book","name":"Comic Book","status":"planned","description":"Chưa có template khung truyện, bóng thoại và bộ asset tương ứng."},
+  {"id":"motion-graphics","name":"Motion Graphics","status":"planned","description":"Chưa triển khai template và thư viện chuyển động riêng."},
+  {"id":"oil-painting","name":"Oil Painting","status":"planned","description":"Cần tranh và texture có quyền sử dụng; chưa có provider tạo ảnh."},
+  {"id":"watercolor","name":"Watercolor","status":"planned","description":"Cần bộ tranh và texture màu nước; chưa triển khai."},
+  {"id":"anime","name":"Anime","status":"planned","description":"Cần character sheet và rig anime; chưa triển khai."},
+  {"id":"3d-cartoon","name":"3D Cartoon","status":"planned","description":"Cần model 3D, rig và template ánh sáng; chưa triển khai. 2.5D không phải 3D."}
+]
