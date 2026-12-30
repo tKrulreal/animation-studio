@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "project": "ep001",
+  "cut": "sfx-v2",
+  "declared": 8,
+  "uses": 8,
+  "failures": [],
+  "warnings": [
+    "bundle ti-bong-rig afb9c881db0a is not validated"
+  ],
+  "unrecorded_references": [
+    {
+      "id": "original-dorm-kitchen-cast",
+      "file": "s01.png",
+      "basis": "same content"
+    }
+  ],
+  "scan": {
+    "dir": "D:\\Animation-Studio\\output\\ep001",
+    "files": 151,
+    "truncated": false
+  },
+  "delivered": true,
+  "catalog": "delivered",
+  "registered": [],
+  "declined_reason": "No new bundles; seven original SFX recorded as media, existing rig reused."
+}

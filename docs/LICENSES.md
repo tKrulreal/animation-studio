@@ -2,6 +2,8 @@
 
 ## Thành phần đang dùng
 
+Bổ sung SFX v2: 7 hiệu ứng phi âm nhạc được tổng hợp bằng code của dự án, dùng bộ tiện ích DSP CStack theo MIT. Không lấy mẫu recording, bài hát hoặc hiệu ứng từ video bên ngoài. Nguồn ở tools/add_sound_effects.py, cue ở episodes/ep001/sound-design.json, WAV dùng lại ở public/assets/sfx. Attribution CStack được giữ trong tools/licenses/CSTACK-LICENSE.
+
 | Thành phần | Version/revision | Quyền/ghi chú |
 |---|---|---|
 | CStack | 72c4a9be18c1a7d455ecc3f5a4d4547725970a10 | MIT, Charles Zheng 2026. Giữ CSTACK-LICENSE trong skill và tools/licenses; camera.tsx lấy trực tiếp, board.py được chuyển thể cho Windows. |

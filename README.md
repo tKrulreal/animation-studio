@@ -25,9 +25,13 @@ Mở http://localhost:3000/EP001-Final để xem animation; storyboard ở http:
 # Chỉ sau khi người dùng duyệt storyboard và đã có EP001-Final
 .\tools\Render-Episode.ps1 -Mode preview
 .\tools\Render-Episode.ps1 -Mode final
+# Bản so sánh thêm SFX local, giữ nguyên bản hình final
+.\tools\Add-SoundEffects.ps1
 ```
 
 `animatic.mp4` là keyframe theo thời lượng giọng đọc, dùng để duyệt truyện/thiết kế/nhịp. `preview.mp4` và `final.mp4` có diễn hoạt tay, chuyển đạo cụ, cân chao, ghép bánh, biểu cảm, miệng theo envelope audio và camera. Bản final được mux trực tiếp từ WAV gốc với gain tĩnh có giới hạn true peak, không nén lại thoại từ bản preview.
+
+`final-sfx-v2.mp4` / `preview-sfx-v2.mp4` là phiên bản thêm hiệu ứng âm thanh nguyên bản tổng hợp local. Cue theo cùng mốc frame/utterance của animation ở `episodes/ep001/sound-design.json`; bản v1 giữ lại để so sánh. Script chỉ mix/mux audio, kiểm tra hash stream hình không đổi. Chưa thêm nhạc nền. Sau khi thay kịch bản/animation cần render lại final trước khi chạy bước này.
 
 Không tự tạo `approval.json` để vượt bước duyệt. Người dùng xác nhận trong hội thoại, Codex mới ghi nhận duyệt gắn với dữ liệu episode.
 

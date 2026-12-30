@@ -1,0 +1,46 @@
+{
+  "project": "ep001",
+  "cut": "sfx-v2",
+  "selected": [
+    {
+      "id": "ti-bong-rig",
+      "role": "character",
+      "artifact_version": "afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab"
+    },
+    {
+      "file": "../../public/assets/sfx/air-pop.wav",
+      "role": "sfx",
+      "id": "sfx-air-pop-local-v1"
+    },
+    {
+      "file": "../../public/assets/sfx/air-swish.wav",
+      "role": "sfx",
+      "id": "sfx-air-swish-local-v1"
+    },
+    {
+      "file": "../../public/assets/sfx/bread-rustle.wav",
+      "role": "sfx",
+      "id": "sfx-bread-rustle-local-v1"
+    },
+    {
+      "file": "../../public/assets/sfx/scale-creak.wav",
+      "role": "sfx",
+      "id": "sfx-scale-creak-local-v1"
+    },
+    {
+      "file": "../../public/assets/sfx/soft-drop.wav",
+      "role": "sfx",
+      "id": "sfx-soft-drop-local-v1"
+    },
+    {
+      "file": "../../public/assets/sfx/table-slide.wav",
+      "role": "sfx",
+      "id": "sfx-table-slide-local-v1"
+    },
+    {
+      "file": "../../public/assets/sfx/wood-tap.wav",
+      "role": "sfx",
+      "id": "sfx-wood-tap-local-v1"
+    }
+  ]
+}

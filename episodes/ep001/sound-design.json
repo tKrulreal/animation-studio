@@ -1,0 +1,21 @@
+{
+  "episode": "ep001",
+  "version": "sfx-v2",
+  "music": null,
+  "source": "Original procedural non-musical effects; CStack DSP utilities (MIT)",
+  "events": [
+    {"id":"ruler-measure","scene_id":"s01","line_index":1,"offset_frames":18,"kind":"wood-tap","peak_dbfs":-20,"pan":-0.2,"description":"Thước dừng lại trên ổ bánh"},
+    {"id":"bread-split","scene_id":"s02","line_index":0,"offset_frames":10,"kind":"bread-rustle","peak_dbfs":-19,"pan":0,"description":"Hai phần bánh tách ra"},
+    {"id":"filling-pass","scene_id":"s03","line_index":0,"offset_frames":9,"kind":"air-swish","peak_dbfs":-25,"pan":0,"description":"Tí chuyền miếng nhân sang Bông"},
+    {"id":"scale-place","scene_id":"s04","line_index":0,"offset_frames":36,"kind":"wood-tap","peak_dbfs":-21,"pan":0,"description":"Thước tựa lên gôm"},
+    {"id":"scale-rock","scene_id":"s04","line_index":2,"offset_frames":0,"kind":"scale-creak","peak_dbfs":-24,"pan":-0.2,"description":"Cân chao khi bắt đầu chuyển nhân"},
+    {"id":"filling-drop-left","scene_id":"s04","line_index":2,"offset_frames":34,"kind":"soft-drop","peak_dbfs":-22,"pan":-0.1,"description":"Phần nhân thứ nhất chạm bàn"},
+    {"id":"filling-drop-right","scene_id":"s04","line_index":2,"offset_frames":68,"kind":"soft-drop","peak_dbfs":-21,"pan":0.1,"description":"Phần nhân thứ hai chạm bàn"},
+    {"id":"scale-level","scene_id":"s05","line_index":0,"offset_frames":34,"kind":"wood-tap","peak_dbfs":-23,"pan":0,"description":"Thước ngừng nghiêng"},
+    {"id":"empty-reaction","scene_id":"s05","line_index":2,"offset_frames":5,"kind":"air-pop","peak_dbfs":-26,"pan":0.2,"description":"Phản ứng nhận ra bánh rỗng"},
+    {"id":"clear-ruler","scene_id":"s05","anchor":"scene_end","offset_frames":-24,"kind":"table-slide","peak_dbfs":-24,"pan":-0.2,"description":"Dọn thước ra mép bàn"},
+    {"id":"new-idea","scene_id":"s06","line_index":1,"offset_frames":4,"kind":"air-pop","peak_dbfs":-23,"pan":0.3,"description":"Nảy ý ghép bánh; một tiếng pop ngắn, không giai điệu"},
+    {"id":"gather-bread","scene_id":"s07","line_index":0,"offset_frames":5,"kind":"bread-rustle","peak_dbfs":-24,"pan":-0.1,"description":"Hai mẩu vỏ được gom vào giữa"},
+    {"id":"sandwich-stack","scene_id":"s07","line_index":1,"offset_frames":23,"kind":"soft-drop","peak_dbfs":-19,"pan":0,"description":"Nửa bánh trên ghép vào chồng nhân"}
+  ]
+}
