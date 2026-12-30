@@ -1,0 +1,25 @@
+{
+  "name": "ai-animation-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Vietnamese cut-out storytelling studio",
+  "scripts": {
+    "studio": "remotion studio src/index.ts --port=3000",
+    "typecheck": "tsc --noEmit",
+    "prepare:episode": ".venv\\Scripts\\python.exe tools/prepare_episode.py ep001",
+    "test": ".venv\\Scripts\\python.exe -m unittest discover -s tools/tests"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.552",
+    "@remotion/media": "4.0.552",
+    "@remotion/captions": "4.0.552",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.552"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

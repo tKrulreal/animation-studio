@@ -1,0 +1,11 @@
+{
+  "project": "ep001",
+  "cut": "final",
+  "selected": [
+    {
+      "id": "ti-bong-rig",
+      "role": "character",
+      "artifact_version": "afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab"
+    }
+  ]
+}

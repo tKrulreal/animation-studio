@@ -1,0 +1,17 @@
+{
+  "project": "AI Animation Studio",
+  "characters": [
+    {"id":"ti","name":"Tí","source":"src/characters/Student.tsx","origin":"original-project-artwork","silhouette":"tóc nhọn lệch, áo xanh cổ tròn, huy hiệu sao","palette":{"shirt":"#43867b","skin":"#f3ba8c","outline":"#263b37"},"poses":["idle","measure","point","carry","celebrate"],"expressions":["happy","focused","annoyed","surprised"]},
+    {"id":"bong","name":"Bông","source":"src/characters/Student.tsx","origin":"original-project-artwork","silhouette":"búi tóc, kính tròn, áo vàng có túi","palette":{"shirt":"#e9b849","skin":"#f3ba8c","outline":"#263b37"},"poses":["idle","point","carry","idea"],"expressions":["happy","focused","suspicious","surprised","idea"]}
+  ],
+  "backgrounds":[{"id":"dorm-kitchen","source":"src/scenes/Kitchen.tsx","origin":"original-project-artwork"}],
+  "props":["sandwich","sandwich-halves","ruler","ruler-scale","eraser","filling","empty-bread","filling-pile","tower-sandwich"],
+  "animation_components":["two-link-arm-ik","speech-envelope-mouth","blink","head-tilt","bezier-prop-travel","spring-settle","camera-parallax"],
+  "music":[],
+  "sfx":[],
+  "rights":"Artwork/code/story created for this project. No external channel assets.",
+  "tts_attribution":"VieNeu-TTS by Pham Nguyen Ngoc Bao; MOSS Audio Tokenizer by OpenMOSS-Team. See docs/LICENSES.md.",
+  "library_root":"public/assets/library",
+  "bundle_id":"ti-bong-rig",
+  "standalone_bundle_status":"Snapshot registered in the local CStack library; project typecheck and render verified. Independent fresh-install validation deferred until cross-episode reuse in Phase 2."
+}

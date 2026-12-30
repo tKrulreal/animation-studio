@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-30",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "git": "git version 2.45.1.windows.1",
+  "node": "v24.18.0",
+  "npm": "12.0.0",
+  "ffmpeg": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 621.47"
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "project": "ep001",
+  "cut": "final",
+  "declared": 1,
+  "uses": 1,
+  "failures": [],
+  "warnings": [
+    "bundle ti-bong-rig afb9c881db0a is not validated"
+  ],
+  "unrecorded_references": [],
+  "scan": {
+    "dir": "D:\\Animation-Studio\\episodes\\ep001",
+    "files": 11,
+    "truncated": false
+  },
+  "delivered": true,
+  "catalog": "delivered",
+  "registered": [
+    {
+      "id": "ti-bong-rig",
+      "artifact_version": "dd6606e917a35ff38261a8d14c5f96d1a512384e13a9c9e79eb73424c1cb0c07"
+    },
+    {
+      "id": "ti-bong-rig",
+      "artifact_version": "afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab"
+    }
+  ],
+  "declined_reason": null
+}

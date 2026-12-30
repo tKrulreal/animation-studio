@@ -1,0 +1,163 @@
+{
+ "schema_version": 2,
+ "exported_at": "2026-12-30T06:55:06.489611+00:00",
+ "tables": {
+  "asset_versions": [
+   {
+    "asset_id": "ti-bong-rig",
+    "version": "afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab",
+    "dir": "bundles/ti-bong-rig/afb9c881db0a",
+    "manifest_json": "{\n  \"content\": {\n    \"dependencies\": [\n      \"npm:react@19.2.4\"\n    ],\n    \"entry\": \"src/characters/Student.tsx\",\n    \"example\": \"src/characters/CharacterExample.tsx\",\n    \"files\": [\n      {\n        \"path\": \"output/ep001/s01.png\",\n        \"sha256\": \"b299333afee2c489fff48886eaf4d6fd6a5b1a4a199edecea4ad21cea95d0cb9\",\n        \"size\": 129291\n      },\n      {\n        \"path\": \"public/assets/manifest.json\",\n        \"sha256\": \"c256f08dbe4a099568dfbdfd50c7d2303b75d57f6417f40c2cbee065a9e12752\",\n        \"size\": 1646\n      },\n      {\n        \"path\": \"src/characters/CharacterExample.tsx\",\n        \"sha256\": \"d6a7f910d0a6b2592f658fec87ac092a31d93d60277bb0e91882620f8bbb5af9\",\n        \"size\": 442\n      },\n      {\n        \"path\": \"src/characters/Student.tsx\",\n        \"sha256\": \"519bf7bdcd475c5baa2a9dd3f1c8407d3b6bf56b0e54672c71a682811cdefa39\",\n        \"size\": 5355\n      }\n    ],\n    \"preview\": \"output/ep001/s01.png\"\n  },\n  \"id\": \"ti-bong-rig\",\n  \"kind\": \"character\",\n  \"record\": {\n    \"created_at\": \"2026-12-30T06:53:35.365829+00:00\",\n    \"origin\": {\n      \"text\": \"Animation-Studio original Phase 1 rig\"\n    },\n    \"planned_use\": \"Two original students with consistent SVG appearance, arm IK and expression parameters\",\n    \"title\": \"Ti and Bong original SVG student rig\"\n  },\n  \"version\": \"afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab\"\n}\n",
+    "project": "ep001",
+    "origin": "{\"text\": \"Animation-Studio original Phase 1 rig\"}",
+    "created_at": "2026-12-30T06:53:35.426337+00:00",
+    "validation": "not-run",
+    "validated_at": null
+   },
+   {
+    "asset_id": "ti-bong-rig",
+    "version": "dd6606e917a35ff38261a8d14c5f96d1a512384e13a9c9e79eb73424c1cb0c07",
+    "dir": "bundles/ti-bong-rig/dd6606e917a3",
+    "manifest_json": "{\n  \"content\": {\n    \"dependencies\": [\n      \"npm:react@19.2.4\"\n    ],\n    \"entry\": \"src/characters/Student.tsx\",\n    \"example\": \"src/characters/CharacterExample.tsx\",\n    \"files\": [\n      {\n        \"path\": \"output/ep001/s01.png\",\n        \"sha256\": \"b299333afee2c489fff48886eaf4d6fd6a5b1a4a199edecea4ad21cea95d0cb9\",\n        \"size\": 129291\n      },\n      {\n        \"path\": \"public/assets/manifest.json\",\n        \"sha256\": \"1873109424aaba067863f02f9f536c0430d8e71de70d577147f52aa3eb9ff90e\",\n        \"size\": 1548\n      },\n      {\n        \"path\": \"src/characters/CharacterExample.tsx\",\n        \"sha256\": \"d6a7f910d0a6b2592f658fec87ac092a31d93d60277bb0e91882620f8bbb5af9\",\n        \"size\": 442\n      },\n      {\n        \"path\": \"src/characters/Student.tsx\",\n        \"sha256\": \"519bf7bdcd475c5baa2a9dd3f1c8407d3b6bf56b0e54672c71a682811cdefa39\",\n        \"size\": 5355\n      }\n    ],\n    \"preview\": \"output/ep001/s01.png\"\n  },\n  \"id\": \"ti-bong-rig\",\n  \"kind\": \"character\",\n  \"record\": {\n    \"created_at\": \"2026-12-30T06:52:36.069946+00:00\",\n    \"origin\": {\n      \"text\": \"Animation-Studio original Phase 1 rig\"\n    },\n    \"planned_use\": \"Two original students with consistent SVG appearance, arm IK and expression parameters\",\n    \"title\": \"Ti and Bong original SVG student rig\"\n  },\n  \"version\": \"dd6606e917a35ff38261a8d14c5f96d1a512384e13a9c9e79eb73424c1cb0c07\"\n}\n",
+    "project": "ep001",
+    "origin": "{\"text\": \"Animation-Studio original Phase 1 rig\"}",
+    "created_at": "2026-12-30T06:52:36.198540+00:00",
+    "validation": "not-run",
+    "validated_at": null
+   }
+  ],
+  "assets": [
+   {
+    "id": "original-dorm-kitchen-cast",
+    "kind": "image",
+    "category": "visual",
+    "title": "Ti Bong original dorm storyboard",
+    "path": "media/image/s01.png",
+    "sha256": "b299333afee2c489fff48886eaf4d6fd6a5b1a4a199edecea4ad21cea95d0cb9",
+    "bytes": 129291,
+    "duration_seconds": null,
+    "width": 540,
+    "height": 960,
+    "sample_rate": null,
+    "peak_dbfs": null,
+    "thumbnail": "previews/original-dorm-kitchen-cast.jpg",
+    "archived": 0,
+    "canonical_id": null,
+    "extra_json": null,
+    "updated_at": "2026-12-30T06:42:17.608398+00:00"
+   },
+   {
+    "id": "ti-bong-rig",
+    "kind": "character",
+    "category": "character",
+    "title": "Ti and Bong original SVG student rig",
+    "path": "bundles/ti-bong-rig/afb9c881db0a/files/src/characters/Student.tsx",
+    "sha256": null,
+    "bytes": null,
+    "duration_seconds": null,
+    "width": null,
+    "height": null,
+    "sample_rate": null,
+    "peak_dbfs": null,
+    "thumbnail": "bundles/ti-bong-rig/afb9c881db0a/files/output/ep001/s01.png",
+    "archived": 0,
+    "canonical_id": null,
+    "extra_json": null,
+    "updated_at": "2026-12-30T06:53:35.414896+00:00"
+   }
+  ],
+  "deliveries": [
+   {
+    "id": 1,
+    "project": "ep001",
+    "cut": "final",
+    "delivered_at": "2026-12-30T06:55:06.320184+00:00",
+    "declared_json": "[{\"id\": \"ti-bong-rig\", \"role\": \"character\", \"artifact_version\": \"afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab\", \"modified\": false, \"cue\": null, \"output_time\": null}]",
+    "registered_json": "[{\"id\": \"ti-bong-rig\", \"artifact_version\": \"dd6606e917a35ff38261a8d14c5f96d1a512384e13a9c9e79eb73424c1cb0c07\"}, {\"id\": \"ti-bong-rig\", \"artifact_version\": \"afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab\"}]",
+    "declined_reason": null
+   }
+  ],
+  "meta": [
+   {
+    "key": "schema_version",
+    "value": "2"
+   }
+  ],
+  "notes": [
+   {
+    "id": 1,
+    "asset_id": "ti-bong-rig",
+    "artifact_version": "dd6606e917a35ff38261a8d14c5f96d1a512384e13a9c9e79eb73424c1cb0c07",
+    "kind": "caveat",
+    "text": "Not validated: Rendered and typechecked in the project; independent fresh-install bundle validation deferred until first cross-episode reuse.",
+    "source": "register --no-validate",
+    "created_at": "2026-12-30T06:52:36.198540+00:00"
+   },
+   {
+    "id": 2,
+    "asset_id": "ti-bong-rig",
+    "artifact_version": "afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab",
+    "kind": "caveat",
+    "text": "Not validated: Rendered and typechecked in the project; independent fresh-install bundle validation deferred until first cross-episode reuse.",
+    "source": "register --no-validate",
+    "created_at": "2026-12-30T06:53:35.426337+00:00"
+   }
+  ],
+  "provenance": [
+   {
+    "asset_id": "original-dorm-kitchen-cast",
+    "source_url": null,
+    "download_url": null,
+    "original_filename": "s01.png",
+    "creator": "AI Animation Studio",
+    "rights_status": "own work",
+    "license": "Original project artwork",
+    "license_url": null,
+    "review_status": null,
+    "selection_status": null,
+    "downloaded_at": "2026-12-30T06:42:17.608398+00:00",
+    "review_notes": null,
+    "spoken_cue": null,
+    "planned_use": "Original dorm-kitchen set with reusable Ti and Bong character designs",
+    "source_in": null,
+    "source_out": null,
+    "audio_use": null
+   },
+   {
+    "asset_id": "ti-bong-rig",
+    "source_url": null,
+    "download_url": null,
+    "original_filename": null,
+    "creator": "AI Animation Studio",
+    "rights_status": "own work",
+    "license": null,
+    "license_url": null,
+    "review_status": null,
+    "selection_status": null,
+    "downloaded_at": null,
+    "review_notes": null,
+    "spoken_cue": null,
+    "planned_use": "Two original students with consistent SVG appearance, arm IK and expression parameters",
+    "source_in": null,
+    "source_out": null,
+    "audio_use": null
+   }
+  ],
+  "tags": [],
+  "uses": [
+   {
+    "id": 1,
+    "asset_id": "ti-bong-rig",
+    "project": "ep001",
+    "version": "final",
+    "cue": null,
+    "output_time": null,
+    "role": "character",
+    "used_at": "2026-12-30T06:54:32.863713+00:00",
+    "artifact_version": "afb9c881db0a0eabbb106123e64c77d75131a052d497ae4e0605e5efa221f2ab",
+    "modified": 0
+   }
+  ],
+  "variants": []
+ }
+}

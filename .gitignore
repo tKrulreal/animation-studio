@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+_vendor/
+output/
+tools/cache/
+tools/tmp/
+public/episodes/*/audio/
+*.log
+__pycache__/
+.serena/
+public/assets/library/
