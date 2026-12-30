@@ -1,0 +1,18 @@
+{
+  "archive": "D:\\Animation-Studio\\archive\\dashboard-retired.zip",
+  "sha256": "72c01e367e05a425e25b4c827fad03a3929e8b0b0eb5691109dd4fba42f8df94",
+  "entries": 148,
+  "bytes": 71501790,
+  "preservedDirectories": [
+    "episodes\\p-05770d08-16c0-4de1-9d4c-08e35633b69c",
+    "episodes\\p-9aba75f2-9724-4cf5-88ac-6058558b6616",
+    "episodes\\p-d125ddb5-86b7-4085-9553-f23c76ebe986",
+    "public\\episodes\\p-05770d08-16c0-4de1-9d4c-08e35633b69c",
+    "public\\episodes\\p-9aba75f2-9724-4cf5-88ac-6058558b6616",
+    "public\\episodes\\p-d125ddb5-86b7-4085-9553-f23c76ebe986",
+    "output\\p-05770d08-16c0-4de1-9d4c-08e35633b69c",
+    "output\\p-9aba75f2-9724-4cf5-88ac-6058558b6616",
+    "output\\p-d125ddb5-86b7-4085-9553-f23c76ebe986",
+    "public\\assets\\imported"
+  ]
+}

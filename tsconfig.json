@@ -5,5 +5,5 @@
     "esModuleInterop": true, "resolveJsonModule": true, "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["src", "dashboard", "vite.config.ts", "remotion.config.ts"]
+  "include": ["src", "remotion.config.ts"]
 }

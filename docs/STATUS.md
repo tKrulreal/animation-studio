@@ -1,6 +1,16 @@
 # Trạng thái bàn giao — 2026-12-30
 
-Phase 0/1 và EP001 giữ nguyên. Phase 2 đã được người dùng cho phép và triển khai: dashboard local, official Codex CLI, job runner SQLite, ba style template, ba lớp âm thanh, scene editor, Player, preview và export. Khởi động bằng start-studio.bat, xem README.md và docs/DASHBOARD-QA.md. Phần dưới giữ lịch sử Phase 0/1; các dòng “chưa có dashboard” trong lịch sử không mô tả trạng thái hiện hành.
+## Điều hành hiện tại
+
+Theo yêu cầu mới nhất, dashboard thử nghiệm đã được gỡ; tiếp tục tạo/sửa video qua cuộc chat như ban đầu. Source, dependency và script của pipeline gốc được khôi phục từ `87d4dd8`; chỉnh sửa có sẵn của người dùng trong `src/compositions/Film.tsx` được giữ nguyên. Không thay model hoặc cấu hình đăng nhập toàn cục.
+
+EP001, audio, approval, các MP4 gốc và thư viện CStack vẫn ở vị trí cũ. Các project/bản nháp/video của dashboard đã được lưu vào `archive/dashboard-retired.zip`, gồm bản xuất JSON của 8 project, 4 job, 3 asset và 91 event; có cả project EP001 nhập vào dashboard. Các tệp của ứng dụng và cache dashboard đã được đưa vào Thùng rác để có thể khôi phục. Chi tiết ở `archive/README.md`.
+
+Kiểm tra sau khôi phục: typecheck đạt, 4 test pipeline gốc đạt, EP001 có 7 cảnh/17 câu/1043 frame và approval hợp lệ. Đã render và xem frame 530 từ `EP001-Final`; server Remotion cổng 3000 hoạt động, dashboard cổng 3210 đã dừng. SHA256 của episode/timing/approval và hai bản `final.mp4`, `final-sfx-v2.mp4` khớp snapshot trước khi dọn. Chỉnh sửa có sẵn của `Film.tsx` giữ nguyên từng byte. `npm prune --offline` gỡ 12 package thừa, package/lock trở về đúng bản gốc. Không render lại hay ghi đè MP4 gốc.
+
+Phần dưới ghi lại kết quả sản xuất EP001 trước khi thử dashboard.
+
+Phase 0 và video thử nghiệm Phase 1 đã hoàn thành: storyboard được duyệt, audio local, phụ đề, rig, bản preview và MP4 diễn hoạt đầy đủ. Thông số kết quả cuối ở output/ep001/qa-final.json và final-resources.json. Dừng để người dùng đánh giá, chưa triển khai Phase 2.
 
 ## Môi trường và phạm vi
 

@@ -1,4 +1,0 @@
-[
-  {"id":"ti","name":"Tí","assetId":"student-ti","rig":"src/characters/Student.tsx","color":"#43867b","voice":"Minh Quân","rights":"Original character created for Animation Studio; CStack MIT rig utilities","description":"Áo xanh, tóc ngắn. Dùng cùng một rig ở mọi cảnh."},
-  {"id":"bong","name":"Bông","assetId":"student-bong","rig":"src/characters/Student.tsx","color":"#e9b849","voice":"Mỹ Duyên","rights":"Original character created for Animation Studio; CStack MIT rig utilities","description":"Áo vàng, kính tròn. Dùng cùng một rig ở mọi cảnh."}
-]
